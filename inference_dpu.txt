@@ -1,0 +1,94 @@
+Namespace(weights='yolov7.pt', source='/home/ubuntu/datasets/license_data/img/test', img_size=640, conf_thres=0.25, iou_thres=0.45, device='cpu', view_img=False, save_txt=False, save_conf=False, nosave=False, classes=None, agnostic_nms=False, augment=False, update=False, project='runs/detect', name='exp', exist_ok=False, no_trace=False, xmodel='../yolov7_kv260_new.xmodel', dpu_bit='dpu.bit')
+[DPU] Using xmodel: ../yolov7_kv260_new.xmodel
+[DPU] Loading overlay: dpu.bit
+[DPU] Loading xmodel: ../yolov7_kv260_new.xmodel
+[DPU] input_shape=(1, 640, 640, 3), output_shape=(1, 80, 80, 18)
+Done. (204.6ms) Inference, (1.0ms) NMS
+ The image with the result is saved in: runs/detect/exp3/Cars101.png
+Done. (200.8ms) Inference, (0.8ms) NMS
+ The image with the result is saved in: runs/detect/exp3/Cars112.png
+Done. (204.3ms) Inference, (0.8ms) NMS
+ The image with the result is saved in: runs/detect/exp3/Cars115.png
+Done. (204.1ms) Inference, (0.8ms) NMS
+ The image with the result is saved in: runs/detect/exp3/Cars116.png
+Done. (196.8ms) Inference, (0.8ms) NMS
+ The image with the result is saved in: runs/detect/exp3/Cars118.png
+Done. (189.1ms) Inference, (0.8ms) NMS
+ The image with the result is saved in: runs/detect/exp3/Cars12.png
+Done. (200.5ms) Inference, (0.8ms) NMS
+ The image with the result is saved in: runs/detect/exp3/Cars120.png
+Done. (200.6ms) Inference, (0.8ms) NMS
+ The image with the result is saved in: runs/detect/exp3/Cars123.png
+Done. (195.6ms) Inference, (0.8ms) NMS
+ The image with the result is saved in: runs/detect/exp3/Cars128.png
+Done. (199.0ms) Inference, (0.8ms) NMS
+ The image with the result is saved in: runs/detect/exp3/Cars13.png
+Done. (195.7ms) Inference, (0.8ms) NMS
+ The image with the result is saved in: runs/detect/exp3/Cars132.png
+Done. (195.7ms) Inference, (0.8ms) NMS
+ The image with the result is saved in: runs/detect/exp3/Cars135.png
+Done. (192.1ms) Inference, (0.8ms) NMS
+ The image with the result is saved in: runs/detect/exp3/Cars142.png
+Done. (198.5ms) Inference, (0.8ms) NMS
+ The image with the result is saved in: runs/detect/exp3/Cars155.png
+Done. (195.8ms) Inference, (0.8ms) NMS
+ The image with the result is saved in: runs/detect/exp3/Cars165.png
+Done. (198.3ms) Inference, (0.8ms) NMS
+ The image with the result is saved in: runs/detect/exp3/Cars171.png
+Done. (198.6ms) Inference, (0.8ms) NMS
+ The image with the result is saved in: runs/detect/exp3/Cars185.png
+Done. (196.4ms) Inference, (0.8ms) NMS
+ The image with the result is saved in: runs/detect/exp3/Cars196.png
+Done. (200.4ms) Inference, (0.8ms) NMS
+ The image with the result is saved in: runs/detect/exp3/Cars202.png
+Done. (196.5ms) Inference, (0.8ms) NMS
+ The image with the result is saved in: runs/detect/exp3/Cars218.png
+Done. (195.1ms) Inference, (0.8ms) NMS
+ The image with the result is saved in: runs/detect/exp3/Cars234.png
+Done. (200.2ms) Inference, (0.8ms) NMS
+ The image with the result is saved in: runs/detect/exp3/Cars243.png
+Done. (195.9ms) Inference, (0.8ms) NMS
+ The image with the result is saved in: runs/detect/exp3/Cars247.png
+Done. (200.3ms) Inference, (0.8ms) NMS
+ The image with the result is saved in: runs/detect/exp3/Cars248.png
+Done. (196.6ms) Inference, (0.8ms) NMS
+ The image with the result is saved in: runs/detect/exp3/Cars249.png
+Done. (199.1ms) Inference, (0.8ms) NMS
+ The image with the result is saved in: runs/detect/exp3/Cars294.png
+Done. (200.4ms) Inference, (0.8ms) NMS
+ The image with the result is saved in: runs/detect/exp3/Cars303.png
+Done. (195.4ms) Inference, (0.8ms) NMS
+ The image with the result is saved in: runs/detect/exp3/Cars305.png
+Done. (190.7ms) Inference, (0.8ms) NMS
+ The image with the result is saved in: runs/detect/exp3/Cars306.png
+Done. (196.5ms) Inference, (0.7ms) NMS
+ The image with the result is saved in: runs/detect/exp3/Cars327.png
+Done. (205.1ms) Inference, (0.8ms) NMS
+ The image with the result is saved in: runs/detect/exp3/Cars379.png
+Done. (190.5ms) Inference, (0.8ms) NMS
+ The image with the result is saved in: runs/detect/exp3/Cars38.png
+Done. (193.5ms) Inference, (0.8ms) NMS
+ The image with the result is saved in: runs/detect/exp3/Cars393.png
+Done. (200.7ms) Inference, (0.8ms) NMS
+ The image with the result is saved in: runs/detect/exp3/Cars398.png
+Done. (199.5ms) Inference, (0.8ms) NMS
+ The image with the result is saved in: runs/detect/exp3/Cars405.png
+Done. (198.1ms) Inference, (0.8ms) NMS
+ The image with the result is saved in: runs/detect/exp3/Cars414.png
+Done. (200.2ms) Inference, (0.8ms) NMS
+ The image with the result is saved in: runs/detect/exp3/Cars427.png
+Done. (195.6ms) Inference, (0.8ms) NMS
+ The image with the result is saved in: runs/detect/exp3/Cars43.png
+Done. (191.3ms) Inference, (0.8ms) NMS
+ The image with the result is saved in: runs/detect/exp3/Cars431.png
+Done. (204.9ms) Inference, (0.8ms) NMS
+ The image with the result is saved in: runs/detect/exp3/Cars46.png
+Done. (200.3ms) Inference, (0.8ms) NMS
+ The image with the result is saved in: runs/detect/exp3/Cars61.png
+Done. (195.3ms) Inference, (0.8ms) NMS
+ The image with the result is saved in: runs/detect/exp3/Cars73.png
+Done. (208.4ms) Inference, (0.8ms) NMS
+ The image with the result is saved in: runs/detect/exp3/Cars79.png
+Done. (198.5ms) Inference, (0.8ms) NMS
+ The image with the result is saved in: runs/detect/exp3/Cars92.png
+Done. (11.889s)
